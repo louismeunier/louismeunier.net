@@ -34,7 +34,7 @@ You can also [report a typo or mistake](https://github.com/louismeunier/notes/is
 <div>
 
 __Fall '26__
-- [Differential Geometry 1]() (MATH525)
+- [Differential Geometry 1](https://notes.louismeunier.net/DiffGeo1/diffgeo1.pdf) (MATH525)
 - [PDEs 1]() (MATH516)
 - [Probability 1]() (MATH544)
 </div>
